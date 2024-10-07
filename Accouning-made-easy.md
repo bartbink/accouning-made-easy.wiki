@@ -16,6 +16,7 @@ In the wiki the design requirements will be stipulated.
 > - Step 3: The app creates a Payment Event for €20 and adjusts the Money Stock (Bank Account) from €1357.75 to €1337.75.
 > - Step 4: A Duality Relationship is established between the delivery event and payment event.
 
+![image](https://github.com/user-attachments/assets/1cd78c92-d680-42fe-ba26-9d25c2e347bd)
 
 
 * Tax Reservation Flow
@@ -23,6 +24,9 @@ In the wiki the design requirements will be stipulated.
 > - Step 1: User accesses "Tax Reservations."
 > - Step 2: App automatically calculates and reserves €1.20 VAT based on the latest purchase.
 > - Step 3: The app transfers the €1.20 from VAT Stock to the general Money Stock.
+
+![image](https://github.com/user-attachments/assets/af001c8e-144c-4e7c-9b16-4f9fb61983db)
+
 
 ### 3. **Functional Requirements**
 - **Core Accounting Features:**
