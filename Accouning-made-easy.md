@@ -8,7 +8,20 @@ In the wiki the design requirements will be stipulated.
 
 ### 2. **User Requirements**
 - **Target Audience:** The app is targeted at sole traders, freelancers, small businesses, online shops, etc.
-- **User Stories:** ...
+- **User Stories:**
+* Purchase Transaction (Greengrocer Example)
+
+- Step 1: User selects “New Purchase” and inputs supplier (wholesaler) details and item (e.g., 200 apples at €20 including 6% VAT).
+- Step 2: The app creates a Delivery Event for 200 apples and adjusts inventory stock from 150 apples to 350 apples.
+- Step 3: The app creates a Payment Event for €20 and adjusts the Money Stock (Bank Account) from €1357.75 to €1337.75.
+- Step 4: A Duality Relationship is established between the delivery event and payment event.
+- Step 5: A Tax Reservation Event is created, adjusting the VAT reserve to reflect the €1.20 VAT claim.
+
+* Tax Reservation Flow
+
+- Step 1: User accesses "Tax Reservations."
+- Step 2: App automatically calculates and reserves €1.20 VAT based on the latest purchase.
+- Step 3: The app transfers the €1.20 from VAT Stock to the general Money Stock.
 
 ### 3. **Functional Requirements**
 - **Core Accounting Features:**
