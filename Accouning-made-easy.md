@@ -31,6 +31,7 @@ In the wiki the design requirements will be stipulated.
   - **Invoicing:** Create, send, and track invoices.
   - **Expense Tracking:** Categorize and track expenses.
   - **Financial Reports:** Generation of balance sheets, income statements, cash flow statements, etc.
+  - **Real-Time Depreciation Tracking:** Incorporate government- or market-driven asset depreciation models for dynamic asset valuation.
 
 - **Additional Features:**
   - **Multi-currency Support:** Handling transactions in different currencies.
