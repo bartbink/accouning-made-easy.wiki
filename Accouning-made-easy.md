@@ -15,7 +15,8 @@ In the wiki the design requirements will be stipulated.
 > - Step 2: The app creates a Delivery Event for 200 apples and adjusts inventory stock from 150 apples to 350 apples.
 > - Step 3: The app creates a Payment Event for €20 and adjusts the Money Stock (Bank Account) from €1357.75 to €1337.75.
 > - Step 4: A Duality Relationship is established between the delivery event and payment event.
-> - Step 5: A Tax Reservation Event is created, adjusting the VAT reserve to reflect the €1.20 VAT claim.
+
+
 
 * Tax Reservation Flow
 
